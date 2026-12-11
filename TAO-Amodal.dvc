@@ -1,0 +1,6 @@
+outs:
+- md5: 0001cddaea0fdc39455279e2593257b9.dir
+  size: 63738264956
+  nfiles: 100
+  hash: md5
+  path: TAO-Amodal

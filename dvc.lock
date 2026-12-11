@@ -1,0 +1,14 @@
+schema: '2.0'
+stages:
+  extract:
+    cmd: python src/data/extract.py TAO-Amodal
+    deps:
+    - path: TAO-Amodal
+      hash: md5
+      md5: d4d991805bce42037e7096d5d1ffb9d6.dir
+      size: 63790595689
+      nfiles: 557842
+    - path: src/data/extract.py
+      hash: md5
+      md5: 52b0a433c91bfc21c735430509aaca21
+      size: 1493

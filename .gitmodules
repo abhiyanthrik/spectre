@@ -1,0 +1,3 @@
+[submodule "tao"]
+	path = tao
+	url = git@github.com:TAO-Dataset/tao.git

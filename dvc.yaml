@@ -1,0 +1,6 @@
+stages:
+  extract:
+    cmd: python src/data/extract.py TAO-Amodal
+    deps:
+    - TAO-Amodal
+    - src/data/extract.py
