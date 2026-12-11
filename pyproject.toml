@@ -10,6 +10,8 @@ requires-python = ">=3.12"
 dependencies = [
     "huggingface-hub>=2.6.0",
     "tao",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
     "tqdm>=4.70.1",
 ]
 
