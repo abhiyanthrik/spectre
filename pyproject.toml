@@ -9,6 +9,13 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "huggingface-hub>=2.6.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "notebook>=7.6.6",
+    "opencv-python>=5.1.0.95",
+    "pandas-stubs~=3.1.2",
+    "pillow>=13.0.0",
+    "seaborn>=0.13.2",
     "tao",
     "torch>=2.15.0",
     "torchvision>=0.29.2",

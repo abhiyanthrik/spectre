@@ -3,6 +3,5 @@
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/tao" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/tao/TAO-Amodal" vcs="Git" />
   </component>
 </project>
